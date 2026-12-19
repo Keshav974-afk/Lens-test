@@ -1,0 +1,6 @@
+{
+  "name": "Optics Bench",
+  "description": "An interactive ray diagram game for practicing image formation with convex and concave lenses using pure thin-lens physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
